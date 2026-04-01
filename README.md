@@ -97,11 +97,4 @@ Launch knives at structures (`&`) under real gravity. Each level is procedurally
 
 ---
 
-## AI Acknowledgement
 
-The modules `mini2.py`, `game.py`, `mini3.py`, and the `mini4` files were developed with assistance from **GitHub Copilot** and **ChatGPT**. AI was used for general syntax checking and code generation, particularly in:
-- Map generation algorithms (`mini2.py`, `game.py`)
-- Gravity simulation (`mini4_physics.py`)
-- ANSI color code systems (`mini4_renderer.py`)
-
-All AI-generated code was critically reviewed, tested, and integrated by the authors. The final implementation and responsibility remain with the authors.
